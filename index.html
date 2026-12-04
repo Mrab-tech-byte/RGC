@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RGC | Finanzas</title>
+<style>
+body{margin:0;font-family:sans-serif;color:#1e293b;line-height:1.5}
+header,footer{background:#0f2537;color:#fff;padding:15px 5%;text-align:center}
+nav a{color:#c59b27;margin:0 10px;text-decoration:none;font-weight:bold}
+main{max-width:850px;margin:auto;padding:20px 5%}
+article{border-left:4px solid #c59b27;background:#f8f9fa;padding:15px;margin:15px 0}
+h2{color:#0f2537;margin-top:0}
+form{display:grid;gap:10px;background:#0f2537;color:#fff;padding:20px;border-radius:8px}
+input,select,textarea,button{padding:10px;border-radius:5px;border:none;font-family:inherit}
+button{background:#c59b27;color:#0f2537;font-weight:bold;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <h1>RGC</h1>
+  <nav>
+    <a href="#s1">Asesoría</a>
+    <a href="#s2">Deuda</a>
+    <a href="#s3">Flujo de Caja</a>
+    <a href="#c">Contacto</a>
+  </nav>
+</header>
+<main>
+  <p>Consultoría financiera para empresas en Bolivia. Contacto directo: <a href="mailto:rgcbolivia64@gmail.com">rgcbolivia64@gmail.com</a></p>
+
+  <article id="s1">
+    <h2>1. Asesoría Financiera</h2>
+    <p>Evaluamos la salud económica de su empresa para mejorar rentabilidad y respaldar decisiones.</p>
+    <ul>
+      <li><b>Diagnóstico:</b> análisis de balances, resultados, liquidez, solvencia y detección de fugas.</li>
+      <li><b>Planeación:</b> presupuestos, evaluación de inversiones (VAN/TIR) y márgenes.</li>
+      <li><b>Resultados:</b> reportes gerenciales y tableros de control.</li>
+    </ul>
+  </article>
+
+  <article id="s2">
+    <h2>2. Estructuración de Deuda</h2>
+    <p>Adecuamos los pasivos a la capacidad real de pago para bajar costos financieros y ordenar plazos.</p>
+    <ul>
+      <li><b>Pasivos:</b> revisión de tasas, garantías, vencimientos y deuda costosa.</li>
+      <li><b>Negociación:</b> consolidación de deuda, proyecciones y apoyo ante entidades.</li>
+      <li><b>Resultados:</b> cronograma de pagos, más capital de trabajo y mejor perfil crediticio.</li>
+    </ul>
+  </article>
+
+  <article id="s3">
+    <h2>3. Armado del Flujo de Caja</h2>
+    <p>Proyectamos ingresos y egresos de efectivo para asegurar liquidez y evitar faltantes.</p>
+    <ul>
+      <li><b>Modelado:</b> flujo operativo, de inversión y financiamiento (semanal, mensual y anual).</li>
+      <li><b>Escenarios:</b> simulación base, optimista y pesimista, cobranza, pagos y reservas.</li>
+      <li><b>Resultados:</b> plantilla editable, control de tesorería y prevención de crisis.</li>
+    </ul>
+  </article>
+
+  <form id="c" onsubmit="enviar(event)">
+    <h2>Escribir a RGC</h2>
+    <input id="n" placeholder="Nombre o empresa" required>
+    <input id="e" type="email" placeholder="Su correo" required>
+    <select id="sv" required>
+      <option value="">Elija un servicio</option>
+      <option>Asesoría Financiera</option>
+      <option>Estructuración de Deuda</option>
+      <option>Armado del Flujo de Caja</option>
+    </select>
+    <textarea id="m" rows="3" placeholder="Detalle su consulta" required></textarea>
+    <button type="submit">Enviar a rgcbolivia64@gmail.com</button>
+  </form>
+</main>
+<footer>© 2026 RGC — rgcbolivia64@gmail.com</footer>
+<script>
+function enviar(ev){
+  ev.preventDefault();
+  const s=encodeURIComponent("RGC: "+sv.value+" - "+n.value);
+  const b=encodeURIComponent("Nombre: "+n.value+"\nCorreo: "+e.value+"\nServicio: "+sv.value+"\n\n"+m.value);
+  location.href="mailto:rgcbolivia64@gmail.com?subject="+s+"&body="+b;
+}
+</script>
+</body>
+</html>
